@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+      "target": "ES6",
+      "module": "CommonJS",
+      "outDir": "dist",
+      "strict": true,
+      "esModuleInterop": true,  // ✅ 이걸 추가하면 해결됨!
+      "resolveJsonModule": true // ✅ dotenv 오류 방지 (JSON 파일 읽을 때 필요)
+    },
+    "include": ["server.ts"]
+  }
+  
